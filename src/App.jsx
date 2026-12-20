@@ -4,14 +4,11 @@ import logoNoBackground from './assets/logoNoBackground.png';
 import pizza from './assets/pizza.jpg';
 import hiring from './assets/hiring.jpg';
 import bangibranch from './assets/bangibranch.jpg';
-import menu1 from './assets/menu1.jpg';
 import Memories from './components/Memories';
-import bakerinaanja from './assets/bakerinaanja.jpg';
 import bakerinaeco from './assets/bakerinaeco.jpg';
-import eco1 from './assets/BakerinaMenu_2026-1.png';
-import eco2 from './assets/BakerinaMenu_2026-2.png';
-import eco3 from './assets/BakerinaMenu_2026-3.png';
-import eco4 from './assets/BakerinaMenu_2026-4.png';
+import eco1 from './assets/menu-dec-2026-1.webp';
+import eco2 from './assets/menu-dec-2026-2.webp';
+import eco3 from './assets/menu-dec-2026-3.webp';
 
 
 export default function App() {
@@ -30,9 +27,9 @@ export default function App() {
 
   const menuData = {
     eco: {
-      title: "Bekerina Menu",
-      pdf: "/menus/BakerinaMenu_2026.pdf", // Path to your PDF in public folder
-      images: [eco1, eco2, eco3, eco4] // Your converted PNGs
+      title: "Bakerina Menu",
+      pdf: "/menus/Bakerina-Menu-Dec-2026.pdf",
+      images: [eco1, eco2, eco3]
     },
   };
 
@@ -552,6 +549,10 @@ export default function App() {
               <div key={index} className="relative group">
                 <img
                   src={img}
+                  width={1654}
+                  height={2339}
+                  loading={index === 0 ? 'eager' : 'lazy'}
+                  decoding="async"
                   alt={`Page ${index + 1}`}
                   className="w-full max-w-4xl mx-auto rounded-lg shadow-2xl border border-white/5"
                 />
